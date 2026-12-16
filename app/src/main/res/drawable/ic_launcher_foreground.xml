@@ -1,0 +1,78 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--
+  PassReady icon: a brown leather passport with a gold globe, and a green "ready" check.
+  Adaptive icon canvas is 108x108; everything important stays inside the 66-unit safe circle.
+-->
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Scaled up a little so it fills the icon like other apps, still inside the safe zone. -->
+    <group
+        android:pivotX="54"
+        android:pivotY="54"
+        android:scaleX="1.1"
+        android:scaleY="1.1"
+        android:translateX="-1.1"
+        android:translateY="-1.6">
+
+        <!-- Soft shadow under the passport -->
+        <path
+            android:fillColor="#263A2114"
+            android:pathData="M40,31.5 H68 A4,4 0 0 1 72,35.5 V75.5 A4,4 0 0 1 68,79.5 H40 A4,4 0 0 1 36,75.5 V35.5 A4,4 0 0 1 40,31.5 Z" />
+
+        <!-- Passport cover -->
+        <path
+            android:fillColor="#FF6F4227"
+            android:pathData="M38,29 H66 A4,4 0 0 1 70,33 V73 A4,4 0 0 1 66,77 H38 A4,4 0 0 1 34,73 V33 A4,4 0 0 1 38,29 Z" />
+
+        <!-- Spine (darker strip on the left) -->
+        <path
+            android:fillColor="#FF5B341F"
+            android:pathData="M38,29 A4,4 0 0 0 34,33 V73 A4,4 0 0 0 38,77 H39.5 V29 Z" />
+
+        <!-- Gold globe emblem -->
+        <path
+            android:pathData="M44.5,46 a10,10 0 1,0 20,0 a10,10 0 1,0 -20,0"
+            android:strokeWidth="2"
+            android:strokeColor="#FFE2B68C" />
+        <path
+            android:pathData="M50,46 a4.5,10 0 1,0 9,0 a4.5,10 0 1,0 -9,0"
+            android:strokeWidth="1.5"
+            android:strokeColor="#FFE2B68C" />
+        <path
+            android:pathData="M44.5,46 H64.5"
+            android:strokeWidth="1.5"
+            android:strokeColor="#FFE2B68C" />
+        <path
+            android:pathData="M45.9,41 H63.1 M45.9,51 H63.1"
+            android:strokeWidth="1.1"
+            android:strokeColor="#FFE2B68C" />
+
+        <!-- Gold "PASSPORT" lettering, drawn as two bars -->
+        <path
+            android:pathData="M45,63 H64"
+            android:strokeWidth="2.2"
+            android:strokeColor="#FFE2B68C"
+            android:strokeLineCap="round" />
+        <path
+            android:pathData="M49,68 H60"
+            android:strokeWidth="1.8"
+            android:strokeColor="#CCE2B68C"
+            android:strokeLineCap="round" />
+
+        <!-- Green "ready" badge with a cream ring -->
+        <path
+            android:fillColor="#FF16A34A"
+            android:strokeColor="#FFFCF8F2"
+            android:strokeWidth="2.5"
+            android:pathData="M58,71 a8,8 0 1,0 16,0 a8,8 0 1,0 -16,0" />
+        <path
+            android:pathData="M62.3,71.2 L65,73.9 L69.8,68.6"
+            android:strokeWidth="2.2"
+            android:strokeColor="#FFFFFFFF"
+            android:strokeLineCap="round"
+            android:strokeLineJoin="round" />
+    </group>
+</vector>
