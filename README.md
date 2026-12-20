@@ -15,6 +15,14 @@ The demo uses bundled policies for 122 destinations. It has no RapidAPI key or w
 - **Map** displays either dataset. The optional location button uses approximate location to preselect a country. Check that it matches your passport.
 - **Profile** lets travellers suggest corrections and track their status. Admins can review suggestions and edit policies in **More**.
 
+## Explore the source
+
+| Question | Start here |
+| --- | --- |
+| Which rules are bundled with the demo? | [Visa policies](app/src/main/assets/visa_policies.json) |
+| How are countries drawn? | [World map data](app/src/main/assets/world_map.json) and [map tests](app/src/test/java/com/example/passready/data/map/WorldMapTest.kt) |
+| How are policy changes checked? | [Policy editing tests](app/src/test/java/com/example/passready/data/sources/PolicyEditingTest.kt) and [suggestion tests](app/src/test/java/com/example/passready/data/suggestions/SuggestionsTest.kt) |
+
 ## Build from source
 
 1. Open the project in Android Studio with Android SDK 37. The Gradle wrapper requests a Java 25 daemon.
